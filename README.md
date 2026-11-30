@@ -4,7 +4,7 @@
 >
 > This is an alias for it, so a guess at the unscoped name doesn't dead-end. **Use it directly:** `npx shipstatic-cli` runs the same program, and `import Ship from 'shipstatic-cli'` loads the same module. Nothing to switch to.
 
-CLI and SDK for [ShipStatic](https://shipstatic.com). Deploy static websites, landing pages, and prototypes instantly from the terminal or code. Free, no account needed.
+CLI and SDK for [ShipStatic](https://shipstatic.com). Upload your HTML from the terminal or code and get a link to share. Free, no account needed.
 
 ## Try it in seconds, no account needed
 
@@ -18,7 +18,7 @@ That's all. There's nothing to install and nothing to sign up for, and it works 
 npx shipstatic-cli ./index.html
 ```
 
-You get back a link you can share right away, and a claim link. The site stays up for 3 days, and opening the claim link keeps it for good. If you're publishing for someone else, give them both links.
+You get back a link you can share right away, and a claim link. The link works for 3 days, and opening the claim link keeps it for good. If you're publishing for someone else, give them both links.
 
 Want it private? Add ShipStatic's built-in password protection, and visitors have to type the password before they see anything:
 

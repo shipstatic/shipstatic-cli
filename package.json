@@ -1,11 +1,18 @@
 {
   "name": "shipstatic-cli",
-  "version": "3.12.1",
-  "description": "CLI and SDK for ShipStatic. Deploy static websites, landing pages, and prototypes instantly from the terminal or code. Free, no account needed. The unscoped name for @shipstatic/ship.",
+  "version": "3.13.0",
+  "description": "CLI and SDK for ShipStatic. Upload your HTML from the terminal or code and get a link to share. Free, no account needed. The unscoped name for @shipstatic/ship.",
   "keywords": [
     "shipstatic",
-    "static-hosting",
+    "html",
+    "html-hosting",
+    "upload-html",
+    "share-html",
+    "hosting",
+    "website",
     "deploy",
+    "static-site",
+    "static-hosting",
     "cli",
     "sdk"
   ],
@@ -72,7 +79,7 @@
     "format": "biome format --write ."
   },
   "dependencies": {
-    "@shipstatic/ship": "^3.12.1"
+    "@shipstatic/ship": "^3.13.0"
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.5",
